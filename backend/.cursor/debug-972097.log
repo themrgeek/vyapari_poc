@@ -1,0 +1,1 @@
+{"sessionId": "972097", "timestamp": 1772130423116, "location": "app/main.py", "message": "Settings loaded OK", "data": {"app_name": "Vyapari POC", "db_url": "sqlite:///./vyapari.db"}, "hypothesisId": "H1"}

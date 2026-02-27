@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+
+# Database
+*.db
+
+# ChromaDB
+chroma_data/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
